@@ -1,0 +1,11 @@
+## Copy this file to local.properties (do NOT commit local.properties to GitHub)
+# Update sdk.dir to your Android SDK location if different:
+sdk.dir=C\:\\Users\\LENOVO\\AppData\\Local\\Android\\Sdk
+
+# Option 1 (Local hackathon demo / testing only):
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
+GEMINI_MODEL=gemini-3.5-flash-lite
+
+# Option 2 (Recommended for public release / Play Store):
+# Deploy proxy/cloudflare-worker.js and put its URL here instead of a raw API key:
+GEMINI_PROXY_URL=
