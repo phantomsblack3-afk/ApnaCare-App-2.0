@@ -27,3 +27,14 @@ Large-print, voice-first elder-care app built for older adults with minimal tech
 3. Choose Build Variant `playDebug` or `directDebug` and press **Run** on a phone or emulator.
 
 Full public launch instructions: **`docs/PUBLISHING_GUIDE.md`**.
+
+
+
+
+Copyright
+
+1) Anshul Adamane
+2) Rehan Ali Saiyyad
+3) Dhanya Meshram
+4) Bhagayshri Satpute
+5) Ayushi Raghuwanishi
